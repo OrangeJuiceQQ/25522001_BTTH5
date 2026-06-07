@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1780327725 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\src\main.cpp
+	<NhanVien.h>
+	<NhanVienSX.h>
+	<NhanVienVP.h>
+	<iostream>
+	<string.h>
+
+1779956233 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\include\nhanvien.h
+	<iostream>
+
+1779955467 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\include\nhanviensx.h
+	<NhanVien.h>
+
+1779955476 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\include\nhanvienvp.h
+	<NhanVien.h>
+
+1779956264 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\src\nhanvien.cpp
+	"NhanVien.h"
+	<iostream>
+
+1779953567 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\src\nhanviensx.cpp
+	"NhanVienSX.h"
+	<iostream>
+
+1779954224 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth1\src\nhanvienvp.cpp
+	"NhanVienVP.h"
+	<iostream>
+

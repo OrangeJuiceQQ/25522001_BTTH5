@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1780638565 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\src\sinhviencaodang.cpp
+	"SinhVienCaoDang.h"
+	<iostream>
+
+1780637322 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\include\sinhviencaodang.h
+	"SinhVien.h"
+
+1780638829 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\include\sinhvien.h
+	<iostream>
+	<string>
+
+1780638787 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\src\sinhviendaihoc.cpp
+	"SinhVienDaiHoc.h"
+
+1780638787 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\include\sinhviendaihoc.h
+	"SinhVien.h"
+
+1780671593 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\src\sinhvien.cpp
+	"SinhVien.h"
+	<iostream>
+
+1780672123 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth3\src\main.cpp
+	<iostream>
+	"SinhVien.h"
+	"SinhVienCaoDang.h"
+	"SinhVienDaiHoc.h"
+

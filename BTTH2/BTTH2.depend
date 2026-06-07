@@ -1,0 +1,42 @@
+# depslib dependency file v1.0
+1780494238 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\src\giaodichcanhochungcu.cpp
+	"GiaoDichCanHoChungCu.h"
+	<iostream>
+	<iomanip>
+
+1780492678 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\include\giaodichcanhochungcu.h
+	"GiaoDich.h"
+
+1780413174 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\include\giaodich.h
+	<iostream>
+	<string>
+
+1780413246 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\src\giaodichnhapho.cpp
+	"GiaoDichNhaPho.h"
+	<iostream>
+	<iomanip>
+
+1780407849 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\include\giaodichnhapho.h
+	"GiaoDich.h"
+
+1780494238 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\src\giaodichdat.cpp
+	"GiaoDichDat.h"
+	<iostream>
+	<iomanip>
+
+1780410801 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\include\giaodichdat.h
+	"GiaoDich.h"
+
+1780412195 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\src\giaodich.cpp
+	"GiaoDich.h"
+	<iostream>
+	<string>
+
+1780494238 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth2\src\main.cpp
+	<iostream>
+	<iomanip>
+	"GiaoDich.h"
+	"GiaoDichDat.h"
+	"GiaoDichNhaPho.h"
+	"GiaoDichCanHoChungCu.h"
+

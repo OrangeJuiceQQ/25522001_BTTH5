@@ -1,0 +1,65 @@
+# depslib dependency file v1.0
+1780753234 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\src\kiemchungvien.cpp
+	"KiemChungVien.h"
+	<iostream>
+	<iomanip>
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\include\kiemchungvien.h
+	"NhanVien.h"
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\include\nhanvien.h
+	<iostream>
+	<string>
+
+1780753210 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\src\laptrinhvien.cpp
+	"LapTrinhVien.h"
+	<iostream>
+	<iomanip>
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\include\laptrinhvien.h
+	"NhanVien.h"
+
+1780754544 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\src\nhanvien.cpp
+	"NhanVien.h"
+	<iostream>
+	<iomanip>
+
+1780753223 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth4\src\main.cpp
+	<iostream>
+	<iomanip>
+	"NhanVien.h"
+	"LapTrinhVien.h"
+	"KiemChungVien.h"
+
+1780753234 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\src\kiemchungvien.cpp
+	"KiemChungVien.h"
+	<iostream>
+	<iomanip>
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\include\kiemchungvien.h
+	"NhanVien.h"
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\include\nhanvien.h
+	<iostream>
+	<string>
+
+1780753210 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\src\laptrinhvien.cpp
+	"LapTrinhVien.h"
+	<iostream>
+	<iomanip>
+
+1780753210 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\include\laptrinhvien.h
+	"NhanVien.h"
+
+1780753223 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\src\main.cpp
+	<iostream>
+	<iomanip>
+	"NhanVien.h"
+	"LapTrinhVien.h"
+	"KiemChungVien.h"
+
+1780754544 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\25522001_btth5\btth4\src\nhanvien.cpp
+	"NhanVien.h"
+	<iostream>
+	<iomanip>
+

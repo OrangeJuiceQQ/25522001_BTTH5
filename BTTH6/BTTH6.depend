@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1780804086 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\src\khachhang.cpp
+	"KhachHang.h"
+	<iostream>
+
+1780802420 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\include\khachhang.h
+	<iostream>
+	<fstream>
+	<string>
+
+1780804086 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\src\khachhanga.cpp
+	"KhachHangA.h"
+
+1780802453 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\include\khachhanga.h
+	"KhachHang.h"
+
+1780802644 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\src\khachhangb.cpp
+	"KhachHangB.h"
+	<iostream>
+
+1780802526 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\include\khachhangb.h
+	"KhachHang.h"
+
+1780802644 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\src\khachhangc.cpp
+	"KhachHangC.h"
+
+1780802644 d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\include\khachhangc.h
+	"KhachHang.h"
+
+1780814612 source:d:\new folder\tu\uit\it002 - lap trinh huong doi tuong\lab\lab5\btth6\src\main.cpp
+	<iostream>
+	<fstream>
+	<iomanip>
+	"KhachHang.h"
+	"KhachHangA.h"
+	"KhachHangB.h"
+	"KhachHangC.h"
+
